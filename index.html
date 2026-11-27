@@ -421,110 +421,21 @@
     .service-link:hover { border-color: var(--gold); }
     .service-link::after { content: ' →'; }
 
-    /* ── BALI RETREAT FEATURE ── */
-    .retreat-feature {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      min-height: 70vh;
-    }
-    .retreat-img {
-      background: var(--bg2);
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .retreat-img img {
-      width: 100%;
-      height: 100%;
-      padding: 2rem;
-      object-fit: contain;
-      filter: brightness(0.9) sepia(0.1);
-    }
-    .retreat-content {
-      background: var(--text);
-      padding: 5rem 4rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-    .retreat-eyebrow {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 11px;
-      letter-spacing: 0.4em;
-      color: var(--gold);
-      text-transform: uppercase;
-      margin-bottom: 2rem;
-    }
-    .retreat-title {
-      font-family: 'Cormorant Garamond', serif;
-      font-weight: 300;
-      font-size: clamp(2rem, 3.5vw, 3rem);
-      line-height: 1.15;
-      color: #fffcf7;
-      margin-bottom: 1.5rem;
-    }
-    .retreat-title em { font-style: italic; color: var(--gold); }
-    .retreat-rule {
-      width: 48px;
-      height: 1px;
-      background: var(--gold);
-      margin: 1.5rem 0;
-    }
-    .retreat-body {
-      font-size: 0.9rem;
-      color: rgba(255,252,247,0.7);
-      line-height: 2;
-      margin-bottom: 1rem;
-    }
-    .retreat-tags {
-      display: flex;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-      margin: 1.5rem 0 2rem;
-    }
-    .retreat-tag {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 11px;
-      letter-spacing: 0.2em;
-      color: var(--gold);
-      border: 1px solid rgba(184,145,62,0.4);
-      padding: 0.3rem 0.8rem;
-      text-transform: uppercase;
-    }
-    .retreat-cta {
-      display: inline-block;
-      background: var(--cta);
-      color: #fff;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 0.9rem;
-      letter-spacing: 0.12em;
-      padding: 0.9rem 2.2rem;
-      text-decoration: none;
-      transition: opacity 0.2s;
-      align-self: flex-start;
-    }
-    .retreat-cta:hover { opacity: 0.88; }
-
-    /* ── CONTACT CTA STRIP ── */
-    .contact-strip {
-      background: var(--bg2);
-      padding: 5rem 3rem;
-      text-align: center;
+    /* ── POEM FEATURE ── */
+    .poem-feature {
+      background: var(--bg);
+      padding: 0;
       border-top: 1px solid var(--faint);
     }
-    .contact-strip h2 {
-      font-family: 'Cormorant Garamond', serif;
-      font-weight: 300;
-      font-size: clamp(1.8rem, 3vw, 2.5rem);
-      margin-bottom: 1rem;
+    .poem-feature iframe {
+      display: block;
+      width: 100%;
+      height: 1700px;
+      border: 0;
     }
-    .contact-strip p {
-      font-size: 0.9rem;
-      color: var(--muted);
-      margin-bottom: 2rem;
+    @media (max-width: 860px) {
+      .poem-feature iframe { height: 2200px; }
     }
-
     /* ── FOOTER ── */
     footer {
       background: var(--text);
@@ -622,9 +533,6 @@
       .testimonials-grid { grid-template-columns: 1fr; }
       .services { padding: 3rem 1.5rem; }
       .services-grid { grid-template-columns: 1fr 1fr; }
-      .retreat-feature { grid-template-columns: 1fr; }
-      .retreat-img { height: 55vw; }
-      .retreat-content { padding: 3rem 1.5rem; }
       footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2rem 1.5rem; }
       .footer-links { flex-wrap: wrap; justify-content: center; }
     }
@@ -643,7 +551,7 @@
     <ul class="nav-links">
       <li><a href="https://asjudy60426-commits.github.io/website/activities/IGNI_about.html">關於 IGNI</a></li>
       <li><a href="#services">服務</a></li>
-      <li><a href="#retreat">峇里島之旅</a></li>
+      <li><a href="#poem-event">生活是一首詩</a></li>
     </ul>
     <a class="nav-cta" href="https://line.me/R/ti/p/@012gesap" target="_blank" rel="noopener">聯絡我們</a>
   </nav>
@@ -661,16 +569,16 @@
         IGNI 透過重生呼吸，連結身體、心理與靈性三個層面。每一口呼吸，都是釋放壓力、喚醒覺察、重建生命動能的開始。
       </p>
       <div class="hero-ctas">
-        <a class="btn-primary" href="https://asjudy60426-commits.github.io/website/activities/igni_retreat_bali.html" target="_blank">峇里島深度之旅</a>
+        <a class="btn-primary" href="#poem-event">生活是一首詩</a>
         <a class="btn-secondary" href="#services">查看所有服務</a>
       </div>
     </div>
     <div class="hero-right">
-      <img src="img/bali_封面.png" alt="峇里島重生之旅" onerror="this.style.background='#F3EEE7';this.style.minHeight='100%';">
+      <img src="img/terra.png" alt="生活是一首詩：森呼吸僻靜" onerror="this.style.background='#F3EEE7';this.style.minHeight='100%';">
       <div class="hero-right-overlay">
-        <div class="overlay-label">2026 深度探索</div>
-        <div class="overlay-title">重生之旅 · 峇里島<br>七日深度轉化</div>
-        <a class="overlay-link" href="https://asjudy60426-commits.github.io/website/activities/igni_retreat_bali.html" target="_blank">了解詳情</a>
+        <div class="overlay-label">一日僻靜・森呼吸</div>
+        <div class="overlay-title">生活是一首詩<br>Life is a poem</div>
+        <a class="overlay-link" href="#poem-event">了解活動</a>
       </div>
     </div>
   </section>
@@ -768,29 +676,9 @@
 
   <hr class="divider">
 
-  <!-- RETREAT FEATURE -->
-  <section class="retreat-feature" id="retreat">
-    <div class="retreat-img">
-      <img src="img/bali_封面.png" alt="峇里島七日深度轉化" onerror="this.style.background='#2C2416';">
-    </div>
-    <div class="retreat-content">
-      <div class="retreat-eyebrow">2026 深度探索</div>
-      <h2 class="retreat-title">
-        望向那座山，<br>
-        你看見的，<br>
-        <em>是你自己</em>
-      </h2>
-      <div class="retreat-rule"></div>
-      <p class="retreat-body">七天，你將完整走過 IGNI Method 五層工作地圖——土、水、火、風、空。峇里島的火山、溫泉、瀑布、星空，每一個地景都是課程的一部分。</p>
-      <p class="retreat-body">這趟旅程，為那些已經準備好認真對待自己生命的人而設計。</p>
-      <div class="retreat-tags">
-        <span class="retreat-tag">七日沉浸</span>
-        <span class="retreat-tag">重生呼吸</span>
-        <span class="retreat-tag">五層工作地圖</span>
-        <span class="retreat-tag">峇里島火山</span>
-      </div>
-      <a class="retreat-cta" href="https://asjudy60426-commits.github.io/website/activities/igni_retreat_bali.html" target="_blank">查看完整行程 →</a>
-    </div>
+  <!-- POEM FEATURE -->
+  <section class="poem-feature" id="poem-event">
+    <iframe src="activities/生活是一首詩_一頁式網頁.html" title="生活是一首詩｜一日森呼吸僻靜"></iframe>
   </section>
 
   <!-- CONTACT STRIP -->
@@ -806,7 +694,6 @@
     <span class="footer-logo">IGNI</span>
     <ul class="footer-links">
       <li><a href="https://asjudy60426-commits.github.io/website/activities/IGNI_about.html" target="_blank">關於 IGNI</a></li>
-      <li><a href="https://asjudy60426-commits.github.io/website/activities/igni_retreat_bali.html" target="_blank">峇里島之旅</a></li>
       <li><a href="https://asjudy60426-commits.github.io/website/activities/igni_1on1session.html" target="_blank">一對一個案</a></li>
       <li><a href="https://asjudy60426-commits.github.io/website/activities/igni_conscious_consultation.html" target="_blank">對焦諮詢</a></li>
       <li><a href="https://asjudy60426-commits.github.io/website/activities/morning_breath_circle.html" target="_blank">早晨呼吸圈</a></li>
