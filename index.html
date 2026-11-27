@@ -402,16 +402,29 @@
     @media (max-width: 860px) {
       .poem-feature iframe { height: 2200px; }
     }
+    .contact-strip {
+      background: var(--bg2);
+      padding: 5rem 3rem;
+      text-align: center;
+      border-top: 1px solid var(--faint);
+    }
+    .contact-strip h2 {
+      margin: 0 auto 1rem;
+      max-width: 800px;
+    }
+    .contact-strip p {
+      margin: 0 auto 2rem;
+      max-width: 650px;
+    }
     /* ── FOOTER ── */
     footer {
       background: var(--text);
       color: rgba(255,252,247,0.55);
-      padding: 3rem 5rem;
-      display: flex;
-      justify-content: space-between;
+      padding: 3rem 5rem 1.5rem;
+      display: grid;
+      grid-template-columns: minmax(140px, 0.7fr) minmax(360px, 2fr) auto;
       align-items: center;
-      flex-wrap: wrap;
-      gap: 1.5rem 2rem;
+      gap: 2rem;
       font-size: 0.78rem;
       letter-spacing: 0.08em;
     }
@@ -422,13 +435,16 @@
       letter-spacing: 0.25em;
       color: rgba(255,252,247,0.9);
       text-transform: uppercase;
+      justify-self: start;
     }
     .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      gap: 2rem;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.9rem 1.5rem;
       list-style: none;
+      margin: 0;
+      padding: 0;
+      justify-items: start;
     }
     .footer-links a {
       color: rgba(255,252,247,0.55);
@@ -484,6 +500,15 @@
       width: 1.55rem;
       height: 1.55rem;
     }
+    .footer-copyright {
+      grid-column: 1 / -1;
+      margin-top: 0.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(184,145,62,0.18);
+      text-align: center;
+      color: rgba(255,252,247,0.42);
+      font-size: 0.72rem;
+    }
 
     /* ── RESPONSIVE ── */
     @media (max-width: 860px) {
@@ -499,8 +524,21 @@
       .testimonials-grid { grid-template-columns: 1fr; }
       .services { padding: 3rem 1.5rem; }
       .services-grid { grid-template-columns: 1fr 1fr; }
-      footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2rem 1.5rem; }
-      .footer-links { flex-wrap: wrap; justify-content: center; }
+      footer {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        text-align: center;
+        gap: 1.75rem;
+        padding: 3rem 1.5rem 1.5rem;
+      }
+      .footer-logo { justify-self: center; }
+      .footer-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-items: center;
+        gap: 0.9rem 2.5rem;
+        text-align: center;
+      }
+      .footer-contact-links { justify-content: center; }
     }
     @media (max-width: 520px) {
       .services-grid { grid-template-columns: 1fr; }
@@ -688,7 +726,7 @@
         </svg>
       </a>
     </div>
-    <span>© 2025 IGNI Studio</span>
+    <span class="footer-copyright">© 2025 IGNI Studio</span>
   </footer>
 
 </body>
