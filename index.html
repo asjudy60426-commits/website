@@ -26,12 +26,23 @@ header h1 span{display:block}
 header .sub{font-size:15px}
 .ridge{display:block;width:100%;height:26vh;min-height:150px}
 .category-list{padding:0 24px;background:var(--ivory);border-bottom:1px solid rgba(183,154,98,.45)}
-.category-list ul{max-width:1120px;min-height:64px;margin:0 auto;padding:0;list-style:none;display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:0 clamp(8px,2vw,28px)}
-.category-list li{display:flex;align-items:stretch}
-.category-list span,.category-list a{display:flex;align-items:center;padding:12px 8px;border-bottom:2px solid transparent;color:var(--grey);letter-spacing:.1em;font-size:14px;line-height:1.5;white-space:nowrap}
+.category-list>ul{max-width:1120px;min-height:64px;margin:0 auto;padding:0;list-style:none;display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:0 clamp(8px,2vw,28px)}
+.category-list>ul>li{display:flex;align-items:stretch;position:relative}
+.category-list>ul>li>span,.category-list>ul>li>a,.category-dropdown summary{display:flex;align-items:center;padding:12px 8px;border-bottom:2px solid transparent;color:var(--grey);letter-spacing:.1em;font-size:14px;line-height:1.5;white-space:nowrap}
 .category-list a{text-decoration:none;transition:color .2s,border-color .2s}
 .category-list a:hover,.category-list a:focus-visible{color:var(--clay);border-bottom-color:var(--gold)}
-.category-list a:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
+.category-list a:focus-visible,.category-dropdown summary:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
+.category-dropdown{position:relative}
+.category-dropdown summary{cursor:pointer;list-style:none}
+.category-dropdown summary::-webkit-details-marker{display:none}
+.category-dropdown summary::after{content:"";width:6px;height:6px;margin:0 0 4px 9px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg)}
+.category-dropdown:hover>summary,.category-dropdown:focus-within>summary,.category-dropdown[open]>summary{color:var(--clay);border-bottom-color:var(--gold)}
+.category-dropdown[open] summary::after{transform:rotate(225deg);margin-bottom:0}
+.category-submenu{position:absolute;top:100%;left:0;z-index:10;min-width:240px;padding:8px 0;list-style:none;display:none;background:var(--ivory);border:1px solid rgba(183,154,98,.55);box-shadow:0 8px 20px rgba(52,54,51,.14)}
+.category-dropdown:hover>.category-submenu,.category-dropdown:focus-within>.category-submenu,.category-dropdown[open]>.category-submenu{display:block}
+.category-submenu li{display:block}
+.category-submenu a{display:block;padding:10px 16px;border:0;color:var(--grey);white-space:nowrap}
+.category-submenu a:hover,.category-submenu a:focus-visible{background:rgba(183,154,98,.12)}
 .btn{display:inline-block;background:var(--clay);color:var(--ivory);text-decoration:none;padding:14px 48px;letter-spacing:.24em;border:1px solid var(--clay)}
 .btn:hover{background:var(--grey);border-color:var(--grey)}
 .btn:focus-visible{outline:3px solid var(--grey);outline-offset:3px}
@@ -66,7 +77,15 @@ footer{background:var(--grey);color:var(--ivory);text-align:center;padding:56px 
     <li><span>世界旅修</span></li>
     <li><span>專業學院</span></li>
     <li><span>合作方案</span></li>
-    <li><span>客製旅程</span></li>
+    <li>
+      <details class="category-dropdown">
+        <summary>客製旅程</summary>
+        <ul class="category-submenu">
+          <li><a href="activities/igni_1on1session.html">一對一重生呼吸個案</a></li>
+          <li><a href="activities/igni_friends.html">三五好友包班</a></li>
+        </ul>
+      </details>
+    </li>
     <li><a href="activities/morning_breath_circle.html">線上課程</a></li>
   </ul>
 </section>
