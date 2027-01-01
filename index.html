@@ -28,7 +28,10 @@ header .sub{font-size:15px}
 .category-list{padding:0 24px;background:var(--ivory);border-bottom:1px solid rgba(183,154,98,.45)}
 .category-list ul{max-width:1120px;min-height:64px;margin:0 auto;padding:0;list-style:none;display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:0 clamp(8px,2vw,28px)}
 .category-list li{display:flex;align-items:stretch}
-.category-list span{display:flex;align-items:center;padding:12px 8px;border-bottom:2px solid transparent;color:var(--grey);letter-spacing:.1em;font-size:14px;line-height:1.5;white-space:nowrap}
+.category-list span,.category-list a{display:flex;align-items:center;padding:12px 8px;border-bottom:2px solid transparent;color:var(--grey);letter-spacing:.1em;font-size:14px;line-height:1.5;white-space:nowrap}
+.category-list a{text-decoration:none;transition:color .2s,border-color .2s}
+.category-list a:hover,.category-list a:focus-visible{color:var(--clay);border-bottom-color:var(--gold)}
+.category-list a:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
 .btn{display:inline-block;background:var(--clay);color:var(--ivory);text-decoration:none;padding:14px 48px;letter-spacing:.24em;border:1px solid var(--clay)}
 .btn:hover{background:var(--grey);border-color:var(--grey)}
 .btn:focus-visible{outline:3px solid var(--grey);outline-offset:3px}
@@ -64,6 +67,7 @@ footer{background:var(--grey);color:var(--ivory);text-align:center;padding:56px 
     <li><span>專業學院</span></li>
     <li><span>合作方案</span></li>
     <li><span>客製旅程</span></li>
+    <li><a href="activities/morning_breath_circle.html">線上課程</a></li>
   </ul>
 </section>
 
