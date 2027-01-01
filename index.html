@@ -25,6 +25,9 @@ header h1 span{display:block}
 .date{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,4vw,32px);letter-spacing:.12em;margin:24px 0 4px}
 header .sub{font-size:15px}
 .ridge{display:block;width:100%;height:26vh;min-height:150px}
+.category-list{padding:24px;background:var(--ivory)}
+.category-list ul{max-width:860px;margin:0 auto;padding:24px;list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;border:1px solid var(--gold)}
+.category-list span{display:block;padding:10px 20px;border:1px solid var(--gold);color:var(--clay);letter-spacing:.12em;font-size:15px;line-height:1.6;white-space:nowrap}
 .btn{display:inline-block;background:var(--clay);color:var(--ivory);text-decoration:none;padding:14px 48px;letter-spacing:.24em;border:1px solid var(--clay)}
 .btn:hover{background:var(--grey);border-color:var(--grey)}
 .btn:focus-visible{outline:3px solid var(--grey);outline-offset:3px}
@@ -66,6 +69,17 @@ footer{background:var(--grey);color:var(--ivory);text-align:center;padding:56px 
     <path fill="#F8F4EC" d="M0 285Q300 250 600 280T1200 270V300H0Z"/>
   </svg>
 </header>
+
+<section class="category-list" aria-label="網站分類">
+  <ul>
+    <li><span>關於LUC LOC</span></li>
+    <li><span>台灣活動</span></li>
+    <li><span>世界旅修</span></li>
+    <li><span>專業學院</span></li>
+    <li><span>合作方案</span></li>
+    <li><span>客製旅程</span></li>
+  </ul>
+</section>
 
 <main>
 <section>
